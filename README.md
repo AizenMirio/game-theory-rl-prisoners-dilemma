@@ -8,6 +8,7 @@ A DQN-based reinforcement learning application for repeated Prisoner's Dilemma, 
 This repository applies value-based reinforcement learning to repeated Prisoner's Dilemma against classic hand-coded opponent strategies.
 
 It is an RL application project built to explore how different state encodings and model choices behave in a simple repeated-game setting.
+Originally developed as IIT Bombay coursework and later expanded into a more reproducible project repo.
 
 The most complete write-up is in [FINAL_RESULTS_REPORT.md](FINAL_RESULTS_REPORT.md).
 
