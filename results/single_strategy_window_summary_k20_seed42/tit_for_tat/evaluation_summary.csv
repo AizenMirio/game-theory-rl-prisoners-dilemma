@@ -1,0 +1,2 @@
+strategy,episodes,mean_reward,mean_player_score,mean_computer_score,mean_agent_cooperate_rate,mean_agent_defect_rate,mean_opponent_cooperate_rate,mean_opponent_defect_rate
+tit_for_tat,30,596,596,591,0.97,0.03,0.975,0.025

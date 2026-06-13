@@ -1,0 +1,8 @@
+strategy,window_mean,window_std,strategy_mean,strategy_std,mean_difference
+always_cooperate,930.8,67.4875,968.0,60.0133,37.2000
+always_defect,172.0,45.607,144.4,51.5077,-27.6000
+tit_for_tat,498.0,115.1625,503.8,151.3161,5.8000
+grudger,178.4,45.3502,174.8,50.874,-3.6000
+forgiving_tit_for_tat,705.0,115.6996,767.2,24.9351,62.2000
+random,517.8133,68.4528,575.6133,32.3849,57.8000
+alternate,578.4,22.2944,591.6,9.7488,13.2000

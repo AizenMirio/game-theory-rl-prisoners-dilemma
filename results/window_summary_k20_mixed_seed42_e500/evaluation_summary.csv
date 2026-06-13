@@ -1,0 +1,8 @@
+strategy,episodes,mean_reward,mean_player_score,mean_computer_score,mean_agent_cooperate_rate,mean_agent_defect_rate,mean_opponent_cooperate_rate,mean_opponent_defect_rate
+random,30,435.8667,435.8667,469.2,0.5228,0.4772,0.4895,0.5105
+always_cooperate,30,970,970,45,0.075,0.925,1.0,0.0
+always_defect,30,194,194,224,0.03,0.97,0.0,1.0
+tit_for_tat,30,525,525,525,0.725,0.275,0.725,0.275
+grudger,30,197,197,357,0.23,0.77,0.07,0.93
+forgiving_tit_for_tat,30,641,641,476,0.745,0.255,0.91,0.09
+alternate,30,545,545,215,0.17,0.83,0.5,0.5

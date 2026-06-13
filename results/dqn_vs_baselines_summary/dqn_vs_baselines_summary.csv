@@ -1,0 +1,8 @@
+opponent_strategy,dqn_score,best_baseline_policy,best_baseline_score,gap_to_baseline
+always_cooperate,970.0,always_defect,1000.0,-30.0
+always_defect,194.0,always_defect,200.0,-6.0
+tit_for_tat,525.0,always_cooperate,600.0,-75.0
+grudger,197.0,always_cooperate,600.0,-403.0
+forgiving_tit_for_tat,641.0,alternate,800.0,-159.0
+random,435.8667,always_defect,597.8667,-162.0
+alternate,545.0,always_defect,600.0,-55.0

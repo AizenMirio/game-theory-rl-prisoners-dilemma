@@ -1,0 +1,2 @@
+strategy,episodes,mean_reward,mean_player_score,mean_computer_score,mean_agent_cooperate_rate,mean_agent_defect_rate,mean_opponent_cooperate_rate,mean_opponent_defect_rate
+always_cooperate,30,1000,1000,0,0.0,1.0,1.0,0.0

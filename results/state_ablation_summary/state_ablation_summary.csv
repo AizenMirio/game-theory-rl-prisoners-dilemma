@@ -1,0 +1,8 @@
+strategy,full_history_score,window_summary_score,strategy_summary_score
+always_cooperate,926,970,600
+always_defect,169,194,199
+tit_for_tat,277,525,600
+grudger,149,197,600
+forgiving_tit_for_tat,444,641,600
+random,493.3667,435.8667,533.3333
+alternate,600,545,597

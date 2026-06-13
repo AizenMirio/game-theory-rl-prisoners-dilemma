@@ -1,0 +1,6 @@
+train_strategy,always_cooperate,always_defect,tit_for_tat,grudger,forgiving_tit_for_tat,random,alternate
+always_cooperate,1.0000,1.0000,0.3389,0.3389,0.2600,0.9854,1.0000
+always_defect,1.0000,1.0000,0.3389,0.3389,0.2600,0.9860,1.0000
+tit_for_tat,0.7880,0.0300,0.9900,0.0847,0.7625,0.5117,0.5500
+grudger,0.6000,0.9400,0.9967,0.9967,0.7500,0.7845,0.9583
+forgiving_tit_for_tat,0.8000,0.3300,0.8472,0.1146,0.9850,0.7294,0.7833

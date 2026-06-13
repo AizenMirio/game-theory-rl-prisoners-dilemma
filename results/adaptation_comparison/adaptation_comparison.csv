@@ -1,0 +1,8 @@
+strategy,window_summary_mlp_reward_at_50,window_summary_mlp_reward_at_200,window_summary_mlp_stabilization_round,window_summary_mlp_coop_rate_final,window_summary_mlp_opponent_prediction_accuracy,strategy_summary_mlp_reward_at_50,strategy_summary_mlp_reward_at_200,strategy_summary_mlp_stabilization_round,strategy_summary_mlp_coop_rate_final,strategy_summary_mlp_opponent_prediction_accuracy,opponent_gru_aux0p2_reward_at_50,opponent_gru_aux0p2_reward_at_200,opponent_gru_aux0p2_stabilization_round,opponent_gru_aux0p2_coop_rate_final,opponent_gru_aux0p2_opponent_prediction_accuracy,window_reward_at_50,strategy_reward_at_50,gru_reward_at_50,window_reward_at_200,strategy_reward_at_200,gru_reward_at_200,window_stabilization_round,strategy_stabilization_round,gru_stabilization_round
+always_cooperate,220,970,14,0.075,,150,600,1,1.0,,190,844,142,0.39,0.86,220,150,190,970,600,844,14,1,142
+always_defect,44,194,6,0.03,,49,199,1,0.005,,48,188,1,0.06,0.865,44,49,48,194,199,188,6,1,1
+tit_for_tat,146,525,108,0.725,,150,600,1,1.0,,149,599,1,0.995,0.96,146,150,149,525,600,599,108,1,1
+grudger,61,197,90,0.23,,150,600,1,1.0,,73,205,14,0.16,0.83,61,150,73,197,600,205,90,1,14
+forgiving_tit_for_tat,153,641,126,0.745,,150,600,1,1.0,,190,767,11,0.56,0.37,153,150,190,641,600,767,126,1,11
+random,98.3333,438.0667,78.23,0.5275,,103.3,535.4333,64.1,0.2002,,125.4,518.7,54.97,0.2578,0.8333,98.3333,103.3,125.4,438.0667,535.4333,518.7,78.23,64.1,54.97
+alternate,114,545,57,0.17,,147,597,1,0.01,,143,593,4,0.025,0.99,114,147,143,545,597,593,57,1,4

@@ -1,0 +1,17 @@
+{
+  "episodes": 500,
+  "rounds": 200,
+  "strategy": "mixed",
+  "seed": 42,
+  "target_update_every": 10,
+  "moving_average_window": 5,
+  "lr": 0.001,
+  "gamma": 0.99,
+  "batch_size": 64,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "epsilon_decay": 0.995,
+  "state_mode": "strategy_summary",
+  "history_window": 20,
+  "state_size": 15
+}
