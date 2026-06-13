@@ -1,5 +1,10 @@
 # Game-Theory RL: Prisoner's Dilemma
 
+[![Tests](https://github.com/AizenMirio/game-theory-rl-prisoners-dilemma/actions/workflows/tests.yml/badge.svg)](https://github.com/AizenMirio/game-theory-rl-prisoners-dilemma/actions/workflows/tests.yml)
+![Python 3.11](https://img.shields.io/badge/python-3.11-blue)
+
+A DQN-based reinforcement learning application for repeated Prisoner's Dilemma, comparing state encodings, fixed-opponent baselines, and adaptation behavior.
+
 This repository applies value-based reinforcement learning to repeated Prisoner's Dilemma against classic hand-coded opponent strategies.
 
 It is an RL application project built to explore how different state encodings and model choices behave in a simple repeated-game setting.
